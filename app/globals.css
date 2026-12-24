@@ -1,0 +1,653 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #226A3B;
+  --green: #226A3B;
+  --leaf: #769B3A;
+  --sun: #F9BA00;
+  --teal: #4D8F92;
+  --coral: #F17E59;
+  --muted: #626B63;
+  --text-body: #3D4540;
+  --dark-teal: #82C4C2;
+  --dark-leaf: #D7E8A8;
+  --dark-body: #E8EEE9;
+  --paper: #fffdf7;
+  --soft: #edf3e7;
+  --line: #dbe4d8;
+  --display-font: var(--font-fredoka), "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body-font: var(--font-poppins), system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+  --font-display: var(--font-fredoka), "Arial Rounded MT Bold", system-ui, sans-serif;
+  --color-ink: var(--ink);
+  --color-green: var(--green);
+  --color-muted: var(--muted);
+  --color-paper: var(--paper);
+  --color-soft: var(--soft);
+  --color-sun: var(--sun);
+  --color-line: var(--line);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--body-font);
+    color: var(--text-body);
+    background-color: var(--paper);
+    line-height: 1.65;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--display-font);
+    font-weight: 700;
+    letter-spacing: -0.022em;
+  }
+
+  h3 {
+    font-family: var(--display-font);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  section {
+    scroll-margin-top: 90px;
+  }
+
+  :focus-visible {
+    outline: 3px solid #F9BA00;
+    outline-offset: 4px;
+  }
+}
+
+/* IVAA Trio-Colour Typography & Section Theme System */
+@layer components {
+  .theme-light h1,
+  .theme-light h2,
+  .theme-light h3 {
+    color: var(--green);
+  }
+
+  .theme-light h1 .hl {
+    color: var(--coral);
+  }
+
+  .theme-light h1 .hl-2 {
+    color: var(--teal);
+  }
+
+  .theme-light h2 .hl {
+    color: var(--teal);
+  }
+
+  .theme-light h2 .hl-2 {
+    color: var(--coral);
+  }
+
+  .theme-light h3 .hl {
+    color: var(--leaf);
+  }
+
+  .theme-light h3 .hl-2 {
+    color: var(--coral);
+  }
+
+  .theme-light .body-copy {
+    color: var(--text-body);
+  }
+
+  .theme-light .muted-copy {
+    color: var(--muted);
+  }
+
+  .theme-dark h1,
+  .theme-dark h2,
+  .theme-dark h3 {
+    color: #ffffff;
+  }
+
+  .theme-dark h1 .hl {
+    color: var(--sun);
+  }
+
+  .theme-dark h1 .hl-2 {
+    color: var(--dark-teal);
+  }
+
+  .theme-dark h2 .hl {
+    color: var(--dark-teal);
+  }
+
+  .theme-dark h2 .hl-2 {
+    color: var(--sun);
+  }
+
+  .theme-dark h3 .hl {
+    color: var(--dark-leaf);
+  }
+
+  .theme-dark h3 .hl-2 {
+    color: var(--sun);
+  }
+
+  .theme-dark .body-copy {
+    color: var(--dark-body);
+  }
+}
+
+/* Heading font-weight refinement across all pages (700 for H1/H2, 600 for H3) */
+main :is(h1, h2).font-extrabold {
+  font-weight: 700;
+}
+
+main h3.font-extrabold {
+  font-weight: 600;
+}
+
+/* Subtle button hover lift on pointer devices */
+@media (hover: hover) {
+  main a.rounded-full,
+  main button[type="submit"],
+  main button[type="button"].rounded-full {
+    transition:
+      transform 220ms var(--ease-out),
+      background-color 220ms ease,
+      color 220ms ease,
+      border-color 220ms ease,
+      box-shadow 220ms ease;
+  }
+
+  main a.rounded-full:hover,
+  main button[type="submit"]:hover,
+  main button[type="button"].rounded-full:hover {
+    transform: translateY(-2px);
+  }
+
+  main a.rounded-full:active,
+  main button[type="submit"]:active,
+  main button[type="button"].rounded-full:active {
+    transform: translateY(0);
+  }
+}
+
+/* Global scroll-in / subtle scroll-out animations */
+html[data-scroll-ready="true"] main section:not([data-no-scroll]),
+html[data-scroll-ready="true"] footer:not([data-no-scroll]),
+html[data-scroll-ready="true"] [data-scroll] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 560ms var(--ease-out),
+    transform 600ms var(--ease-out);
+}
+
+html[data-scroll-ready="true"] [data-scroll="fade"] {
+  transform: none;
+}
+
+html[data-scroll-ready="true"] [data-scroll="left"] {
+  transform: translateX(-20px);
+}
+
+html[data-scroll-ready="true"] [data-scroll="right"] {
+  transform: translateX(20px);
+}
+
+/* Granular element animations inside sections */
+html[data-scroll-ready="true"] [data-anim="heading"] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 540ms var(--ease-out),
+    transform 560ms var(--ease-out);
+}
+
+html[data-scroll-ready="true"] [data-anim="copy"] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 540ms var(--ease-out) 60ms,
+    transform 560ms var(--ease-out) 60ms;
+}
+
+html[data-scroll-ready="true"] [data-anim="card"] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 540ms var(--ease-out) var(--anim-delay, 0ms),
+    transform 580ms var(--ease-out) var(--anim-delay, 0ms);
+}
+
+html[data-scroll-ready="true"] [data-anim="media"] {
+  opacity: 0;
+  transform: scale(0.97);
+  transition:
+    opacity 580ms var(--ease-out),
+    transform 620ms var(--ease-out);
+}
+
+/* Revealed state */
+html[data-scroll-ready="true"] main section:not([data-no-scroll])[data-in="true"],
+html[data-scroll-ready="true"] footer:not([data-no-scroll])[data-in="true"],
+html[data-scroll-ready="true"] [data-scroll][data-in="true"],
+html[data-scroll-ready="true"] [data-anim][data-in="true"] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Restrained desktop-only scroll-out after reveal (never hides content abruptly) */
+@media (min-width: 768px) {
+  html[data-scroll-ready="true"] main section:not([data-no-scroll])[data-revealed="true"][data-in="false"],
+  html[data-scroll-ready="true"] footer:not([data-no-scroll])[data-revealed="true"][data-in="false"] {
+    opacity: 0.88;
+    transform: translateY(8px);
+  }
+}
+
+/* Mobile-specific lighter animation settings */
+@media (max-width: 767px) {
+  html[data-scroll-ready="true"] main section:not([data-no-scroll]),
+  html[data-scroll-ready="true"] footer:not([data-no-scroll]),
+  html[data-scroll-ready="true"] [data-scroll],
+  html[data-scroll-ready="true"] [data-anim="heading"],
+  html[data-scroll-ready="true"] [data-anim="copy"],
+  html[data-scroll-ready="true"] [data-anim="card"],
+  html[data-scroll-ready="true"] [data-anim="media"] {
+    transform: translateY(10px);
+    transition-duration: 420ms;
+    transition-delay: min(var(--anim-delay, 0ms), 140ms);
+  }
+
+  html[data-scroll-ready="true"] main section:not([data-no-scroll])[data-revealed="true"],
+  html[data-scroll-ready="true"] footer:not([data-no-scroll])[data-revealed="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-scroll-ready="true"] main section:not([data-no-scroll]),
+  html[data-scroll-ready="true"] footer:not([data-no-scroll]),
+  html[data-scroll-ready="true"] [data-scroll],
+  html[data-scroll-ready="true"] [data-anim] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Custom playful crayon cursor (desktop fine-pointer devices only) */
+@media (hover: hover) and (pointer: fine) {
+  html.has-crayon-cursor,
+  html.has-crayon-cursor * {
+    cursor: none !important;
+  }
+
+  html.has-crayon-cursor input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
+  html.has-crayon-cursor textarea {
+    cursor: text !important;
+  }
+}
+
+@keyframes crayon-sparkle {
+  0%,
+  100% {
+    transform: scale(0.85) rotate(0deg);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.18) rotate(22deg);
+    opacity: 1;
+  }
+}
+
+@keyframes crayon-burst-dot {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--bx)), calc(-50% + var(--by))) scale(0);
+    opacity: 0;
+  }
+}
+
+.animate-crayon-sparkle {
+  animation: crayon-sparkle 1.1s ease-in-out infinite;
+}
+
+.animate-crayon-burst {
+  animation: crayon-burst-dot 420ms var(--ease-out) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-crayon-sparkle,
+  .animate-crayon-burst {
+    animation: none;
+  }
+}
+
+/* Global IVAA Preloader ("Growing Little Leaves") */
+@keyframes ivaa-leaf-left {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(-18deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes ivaa-leaf-right {
+  0% {
+    opacity: 0;
+    transform: scale(0.2) rotate(18deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes ivaa-sun-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.75);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ivaa-rays-appear {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ivaa-stage-fade {
+  0%,
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes ivaa-logo-reveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes ivaa-tagline-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ivaa-dot-bounce {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateY(-5px) scale(1.15);
+    opacity: 1;
+  }
+}
+
+.ivaa-preloader-leaf-left {
+  transform-box: fill-box;
+  transform-origin: bottom right;
+  animation: ivaa-leaf-left 450ms var(--ease-out) both;
+}
+
+.ivaa-preloader-leaf-right {
+  transform-box: fill-box;
+  transform-origin: bottom left;
+  animation: ivaa-leaf-right 480ms var(--ease-out) 90ms both;
+}
+
+.ivaa-preloader-sun {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: ivaa-sun-rise 480ms var(--ease-out) 180ms both;
+}
+
+.ivaa-preloader-rays {
+  transform-box: fill-box;
+  transform-origin: center 54px;
+  animation: ivaa-rays-appear 420ms var(--ease-out) 280ms both;
+}
+
+.ivaa-preloader-stage-decor {
+  animation: ivaa-stage-fade 900ms var(--ease-out) forwards;
+}
+
+.ivaa-preloader-logo {
+  animation: ivaa-logo-reveal 520ms var(--ease-out) 260ms both;
+}
+
+.ivaa-preloader-tagline {
+  animation: ivaa-tagline-in 450ms var(--ease-out) 380ms both;
+}
+
+.ivaa-preloader-dot {
+  animation: ivaa-dot-bounce 1.1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ivaa-preloader-leaf-left,
+  .ivaa-preloader-leaf-right,
+  .ivaa-preloader-sun,
+  .ivaa-preloader-rays,
+  .ivaa-preloader-stage-decor,
+  .ivaa-preloader-logo,
+  .ivaa-preloader-tagline,
+  .ivaa-preloader-dot {
+    animation: none;
+  }
+
+  .ivaa-preloader-stage-decor {
+    opacity: 0;
+  }
+}
+
+/* Signature IVAA Micro-Interactions & Decorative Animations */
+@keyframes ivaa-sun-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ivaa-sun-pulse {
+  0%,
+  100% {
+    opacity: 0.88;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes ivaa-leaf-sway {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes ivaa-plane-glide {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(8px, -6px, 0) rotate(-4deg);
+  }
+}
+
+@keyframes ivaa-cloud-drift {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(14px);
+  }
+}
+
+@keyframes ivaa-rainbow-draw {
+  from {
+    stroke-dashoffset: var(--arc-len, 145);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ivaa-sun-spin {
+  animation: ivaa-sun-spin 26s linear infinite;
+}
+
+.ivaa-sun-wrap:hover .ivaa-sun-spin {
+  animation-duration: 8s;
+}
+
+.ivaa-sun-rays {
+  transform-origin: 24px 24px;
+  animation: ivaa-sun-pulse 3.2s ease-in-out infinite;
+}
+
+.ivaa-leaf-sway-a {
+  transform-origin: 26px 45px;
+  animation: ivaa-leaf-sway 4.4s ease-in-out infinite;
+}
+
+.ivaa-leaf-sway-b {
+  transform-origin: 28px 45px;
+  animation: ivaa-leaf-sway 4.4s ease-in-out 0.6s infinite reverse;
+}
+
+.ivaa-plane-glide {
+  animation: ivaa-plane-glide 5.5s ease-in-out infinite;
+}
+
+.ivaa-cloud {
+  animation: ivaa-cloud-drift 11s ease-in-out infinite;
+}
+
+.ivaa-rainbow-arc {
+  stroke-dasharray: var(--arc-len, 145);
+  stroke-dashoffset: var(--arc-len, 145);
+}
+
+.ivaa-rainbow[data-in="true"] .ivaa-rainbow-arc {
+  animation: ivaa-rainbow-draw 900ms var(--ease-out) forwards;
+}
+
+.ivaa-block-a,
+.ivaa-block-b,
+.ivaa-block-c {
+  transition: transform 280ms var(--ease-out);
+}
+
+@media (hover: hover) {
+  .ivaa-blocks:hover .ivaa-block-a {
+    transform: translateY(-4px);
+  }
+  .ivaa-blocks:hover .ivaa-block-b {
+    transform: translateY(-7px);
+    transition-delay: 50ms;
+  }
+  .ivaa-blocks:hover .ivaa-block-c {
+    transform: translateY(-5px);
+    transition-delay: 100ms;
+  }
+
+  /* Card hover lift & soft shadow */
+  main li.rounded-\[1\.75rem\],
+  main li.rounded-\[2rem\],
+  main li.rounded-3xl,
+  main article.rounded-\[2rem\] {
+    transition:
+      transform 260ms var(--ease-out),
+      box-shadow 260ms var(--ease-out);
+  }
+
+  main li.rounded-\[1\.75rem\]:hover,
+  main li.rounded-\[2rem\]:hover,
+  main li.rounded-3xl:hover,
+  main article.rounded-\[2rem\]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px -16px rgba(34, 106, 59, 0.2);
+  }
+
+  /* Subtle gallery / feature image zoom on hover */
+  .ivaa-zoom-img {
+    transition: transform 420ms var(--ease-out);
+  }
+
+  .group:hover .ivaa-zoom-img {
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 767px) {
+  .ivaa-cloud,
+  .ivaa-plane-glide,
+  .ivaa-sun-rays {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ivaa-sun-spin,
+  .ivaa-sun-rays,
+  .ivaa-leaf-sway-a,
+  .ivaa-leaf-sway-b,
+  .ivaa-plane-glide,
+  .ivaa-cloud,
+  .ivaa-rainbow[data-in="true"] .ivaa-rainbow-arc {
+    animation: none;
+  }
+
+  .ivaa-rainbow-arc {
+    stroke-dashoffset: 0;
+  }
+}
