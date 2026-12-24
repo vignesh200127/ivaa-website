@@ -30,7 +30,7 @@ export default async function Footer() {
         <div className="mx-auto max-w-7xl px-5 pb-6 pt-8 sm:px-8 sm:pt-10 lg:px-12">
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.1fr] lg:gap-16">
             {/* Brand + tagline */}
-            <div className="md:col-span-2 lg:col-span-1">
+            <div className="text-center md:col-span-2 md:text-left lg:col-span-1">
               <div className="inline-block rounded-2xl bg-[#fffdf7] p-2">
                 <Image
                   src="/images/logo/logo.png"
@@ -44,13 +44,13 @@ export default async function Footer() {
                 Where Little Wings Take{" "}
                 <em className="font-extrabold not-italic text-[#ffe08a]">Flight.</em>
               </p>
-              <p className="mt-3 max-w-sm text-base leading-relaxed text-white/85">
+              <p className="mx-auto mt-3 max-w-sm text-base leading-relaxed text-white/85 md:mx-0">
                 Same Nest, New Wings. Same heart, a new beginning.
               </p>
             </div>
 
             {/* Explore links */}
-            <nav aria-label="Footer" className="lg:pt-12">
+            <nav aria-label="Footer" className="text-center md:text-left lg:pt-12">
               <h2 className="text-2xl font-extrabold sm:text-3xl">Explore IVAA</h2>
               <ul className="mt-4 space-y-2.5">
                 {exploreLinks.map((l) => (
@@ -67,7 +67,7 @@ export default async function Footer() {
             </nav>
 
             {/* Contact card */}
-            <div className="theme-light relative self-start rounded-[2rem] rounded-tr-[3.5rem] bg-[#ffe08a] p-6 text-[#3D4540] sm:p-8 lg:mt-6">
+            <div className="theme-light relative self-start rounded-[2rem] rounded-tr-[3.5rem] bg-[#ffe08a] p-6 text-center text-[#3D4540] sm:p-8 md:text-left lg:mt-6">
               <span
                 aria-hidden="true"
                 className="absolute -top-5 right-4 grid h-12 w-12 place-items-center rounded-full bg-[#f6b8a8] sm:right-6"
@@ -82,7 +82,7 @@ export default async function Footer() {
               </span>
               <h2 className="text-2xl font-extrabold !text-[#226A3B] sm:text-3xl">Come say hello</h2>
               <p className="mt-2 text-lg font-medium">Hongasandra, Bengaluru</p>
-              <div className="mt-4 flex flex-col gap-2 text-base font-bold">
+              <div className="mt-4 flex flex-col items-center gap-2 text-base font-bold md:items-start">
                 <a
                   href="https://maps.google.com/?q=Hongasandra+Bengaluru"
                   target="_blank"
@@ -108,7 +108,7 @@ export default async function Footer() {
           </div>
 
           {/* Bottom bar */}
-          <div className="mt-12 flex flex-col gap-3 border-t border-white/20 pt-5 text-sm text-white/90 sm:flex-row sm:items-center sm:justify-between sm:text-base">
+          <div className="mt-12 flex flex-col gap-3 border-t border-white/20 pt-5 text-center text-sm text-white/90 sm:flex-row sm:items-center sm:justify-between sm:text-left sm:text-base">
             <p>
               © {year} IVAA Early Years. All rights reserved.{" "}
               <span className="block sm:inline sm:before:content-['·_']">

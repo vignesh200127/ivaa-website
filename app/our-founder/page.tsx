@@ -88,7 +88,13 @@ const leadership = [
   },
 ];
 
-const Eyebrow = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => (
+const Eyebrow = ({
+  children,
+  className = "",
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) => (
   <span
     className={`inline-block rounded-full bg-[#fff4cf] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#226A3B] ${className}`}
   >
@@ -108,21 +114,6 @@ export default function OurFounderPage() {
               aria-hidden="true"
               className="pointer-events-none absolute -bottom-3 -right-3 h-[84%] w-[84%] rounded-[3rem] rounded-tl-[8rem] bg-[#F9BA00]/85"
             />
-            <svg
-              width="34"
-              height="34"
-              viewBox="0 0 34 34"
-              fill="none"
-              aria-hidden="true"
-              className="pointer-events-none absolute -right-2 top-4 z-20 text-[#F9BA00]"
-            >
-              <path
-                d="M6 16l6-6M14 9l1-6M20 14l6-2"
-                stroke="currentColor"
-                strokeWidth="3"
-                strokeLinecap="round"
-              />
-            </svg>
             <div className="relative z-10 aspect-[4/3.6] overflow-hidden rounded-[2.5rem] rounded-tr-[6rem] border-4 border-white bg-[#e3eed2] shadow-[0_24px_48px_-20px_rgba(34,106,59,0.22)]">
               <Image
                 src="/images/home/founder-placeholder.webp"
@@ -137,7 +128,10 @@ export default function OurFounderPage() {
 
           {/* Right: Name, designation & headline */}
           <div>
-            <nav aria-label="Breadcrumb" className="text-sm text-[#626B63] sm:text-base">
+            <nav
+              aria-label="Breadcrumb"
+              className="text-sm text-[#626B63] sm:text-base"
+            >
               <Link href="/" className="underline underline-offset-4">
                 Home
               </Link>{" "}
@@ -178,8 +172,9 @@ export default function OurFounderPage() {
             </p>
 
             <p className="mt-4 max-w-xl text-base leading-relaxed text-[#3D4540] sm:text-lg">
-              An early childhood education advocate, Ms. Ananya Rao founded IVAA with a simple
-              belief — that every child deserves a joyful, nurturing and meaningful start to life.
+              An early childhood education advocate, Ms. Ananya Rao founded IVAA
+              with a simple belief — that every child deserves a joyful,
+              nurturing and meaningful start to life.
             </p>
           </div>
         </div>
@@ -196,14 +191,16 @@ export default function OurFounderPage() {
               </h2>
               <div className="mt-5 space-y-4 text-base leading-relaxed text-[#3D4540] sm:text-lg">
                 <p>
-                  IVAA began with a deep passion for early childhood education and a vision to
-                  create learning spaces where children feel safe, valued and inspired to explore,
-                  learn and grow at their own pace.
+                  IVAA began with a deep passion for early childhood education
+                  and a vision to create learning spaces where children feel
+                  safe, valued and inspired to explore, learn and grow at their
+                  own pace.
                 </p>
                 <p>
-                  With years of experience in education and a strong understanding of child
-                  development, Ms. Ananya set out to build a preschool that blends care, creativity
-                  and a future-ready curriculum.
+                  With years of experience in education and a strong
+                  understanding of child development, Ms. Ananya set out to
+                  build a preschool that blends care, creativity and a
+                  future-ready curriculum.
                 </p>
               </div>
             </div>
@@ -233,8 +230,8 @@ export default function OurFounderPage() {
                 Our <span className="hl">Vision</span>
               </h3>
               <p className="mt-3 text-base leading-relaxed text-[#3D4540]">
-                To be a leading preschool brand that nurtures happy, confident and compassionate
-                global citizens.
+                To be a leading preschool brand that nurtures happy, confident
+                and compassionate global citizens.
               </p>
             </div>
 
@@ -262,8 +259,9 @@ export default function OurFounderPage() {
                 Our <span className="hl-2">Mission</span>
               </h3>
               <p className="mt-3 text-base leading-relaxed text-[#3D4540]">
-                To provide a safe, engaging and enriching learning environment that fosters
-                curiosity, creativity, independence and a lifelong love for learning.
+                To provide a safe, engaging and enriching learning environment
+                that fosters curiosity, creativity, independence and a lifelong
+                love for learning.
               </p>
             </div>
           </div>
@@ -300,9 +298,10 @@ export default function OurFounderPage() {
               “
             </span>
             <p className="-mt-3 text-lg font-medium leading-relaxed text-[#3D4540] sm:text-xl">
-              At IVAA, we see every child as a unique individual with immense potential. Our goal is
-              to create an environment where they can be curious, expressive and confident, while
-              building a strong foundation for life.”
+              At IVAA, we see every child as a unique individual with immense
+              potential. Our goal is to create an environment where they can be
+              curious, expressive and confident, while building a strong
+              foundation for life.”
             </p>
           </blockquote>
         </div>
@@ -314,7 +313,8 @@ export default function OurFounderPage() {
           <div className="text-center">
             <Eyebrow>Our Journey</Eyebrow>
             <h2 className="mt-4 text-[clamp(2rem,5vw,3.35rem)] font-bold leading-[1.08] tracking-tight">
-              The <span className="hl-2">IVAA</span> <span className="hl">Journey</span>
+              The <span className="hl-2">IVAA</span>{" "}
+              <span className="hl">Journey</span>
             </h2>
             <p className="mt-3 text-base text-[#3D4540] sm:text-lg">
               A journey of passion, purpose and growing impact.
@@ -328,7 +328,10 @@ export default function OurFounderPage() {
             />
             <ol className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
               {milestones.map((m) => (
-                <li key={m.year} className="relative flex flex-col items-center text-center">
+                <li
+                  key={m.year}
+                  className="relative flex flex-col items-center text-center"
+                >
                   <span
                     className={`relative z-10 grid h-16 w-16 place-items-center rounded-full text-white shadow-md ${m.bg}`}
                   >
@@ -346,9 +349,13 @@ export default function OurFounderPage() {
                       {m.icon}
                     </svg>
                   </span>
-                  <p className="mt-4 font-display text-2xl font-bold text-[#226A3B]">{m.year}</p>
+                  <p className="mt-4 font-display text-2xl font-bold text-[#226A3B]">
+                    {m.year}
+                  </p>
                   <h3 className="mt-1 text-lg font-semibold">{m.title}</h3>
-                  <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#626B63]">{m.text}</p>
+                  <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#626B63]">
+                    {m.text}
+                  </p>
                 </li>
               ))}
             </ol>
@@ -362,11 +369,12 @@ export default function OurFounderPage() {
           <div>
             <Eyebrow>Our Leadership</Eyebrow>
             <h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-bold leading-[1.08] tracking-tight">
-              The People <span className="hl-2">Behind</span> <span className="hl">IVAA</span>
+              The People <span className="hl-2">Behind</span>{" "}
+              <span className="hl">IVAA</span>
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#3D4540]">
-              A dedicated team of educators and professionals committed to shaping meaningful early
-              learning experiences.
+              A dedicated team of educators and professionals committed to
+              shaping meaningful early learning experiences.
             </p>
           </div>
 
@@ -376,7 +384,9 @@ export default function OurFounderPage() {
                 key={member.name}
                 className="overflow-hidden rounded-[1.5rem] border border-[#226A3B]/10 bg-white p-3 text-center shadow-2xs"
               >
-                <div className={`relative aspect-square overflow-hidden rounded-2xl ${member.bg}`}>
+                <div
+                  className={`relative aspect-square overflow-hidden rounded-2xl ${member.bg}`}
+                >
                   <Image
                     src={member.img}
                     alt={member.name}
@@ -404,7 +414,8 @@ export default function OurFounderPage() {
               <span className="hl">learning journey.</span>
             </h2>
             <p className="mt-4 max-w-lg text-base leading-relaxed text-[#3D4540] sm:text-lg">
-              Join us in nurturing happy, confident and future-ready children at IVAA Early Years.
+              Join us in nurturing happy, confident and future-ready children at
+              IVAA Early Years.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
