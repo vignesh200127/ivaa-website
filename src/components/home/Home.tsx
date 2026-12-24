@@ -19,7 +19,7 @@ function Hero() {
             Preschool &amp; daycare in Hongasandra
           </p>
 
-          <h1 className="mt-4 text-[clamp(2.75rem,8vw,5.5rem)] font-extrabold leading-[1.02] tracking-tight">
+          <h1 className="mt-4 text-[clamp(2.2rem,8vw,5.5rem)] font-extrabold leading-[1.02] tracking-tight">
             Where <span className="hl-2">Little Wings</span> Take{" "}
             <span className="hl inline-block border-b-[6px] border-[#F9BA00]">
               Flight
@@ -598,12 +598,12 @@ function CampusSection() {
                       className="absolute inset-0 bg-gradient-to-t from-[#183d2c]/90 via-[#183d2c]/20 to-transparent"
                     />
                     <span className="absolute inset-x-3 bottom-3 flex items-end justify-between gap-2 sm:inset-x-4 sm:bottom-4">
-                      <span className="text-lg font-extrabold leading-tight text-white sm:text-xl">
+                      <span className="text-base font-extrabold leading-tight text-white sm:text-lg lg:text-xl">
                         {c.title}
                       </span>
                       <span
                         aria-hidden="true"
-                        className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#F9BA00] font-bold text-[#226A3B]"
+                        className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#F9BA00] text-sm font-bold text-[#226A3B] sm:h-8 sm:w-8 sm:text-base"
                       >
                         +
                       </span>
@@ -611,12 +611,12 @@ function CampusSection() {
                   </div>
 
                   {/* Back Side */}
-                  <div className="theme-dark absolute inset-0 flex h-full w-full flex-col justify-between rounded-2xl bg-[#226A3B] p-4 text-white [backface-visibility:hidden] [transform:rotateY(180deg)] sm:rounded-3xl sm:p-6">
+                  <div className="theme-dark absolute inset-0 flex h-full w-full flex-col justify-between rounded-2xl bg-[#226A3B] p-3 text-white [backface-visibility:hidden] [transform:rotateY(180deg)] sm:rounded-3xl sm:p-5 lg:p-6">
                     <div>
-                      <h3 className="text-lg font-extrabold leading-tight text-white sm:text-xl">
+                      <h3 className="text-sm font-extrabold leading-tight text-white sm:text-lg lg:text-xl">
                         {c.title}
                       </h3>
-                      <p className="mt-3 text-xs leading-relaxed text-[#E8EEE9] sm:text-sm">
+                      <p className="mt-1.5 line-clamp-4 text-[11px] leading-snug text-[#E8EEE9] sm:mt-3 sm:line-clamp-none sm:text-sm sm:leading-relaxed">
                         {c.desc}
                       </p>
                     </div>

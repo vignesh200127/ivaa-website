@@ -304,7 +304,7 @@ async function BlogContent({ searchParams }: Props) {
             <p className="mt-6 text-sm font-bold uppercase tracking-[0.18em] text-[#226A3B]">
               The IVAA blog
             </p>
-            <h1 className="mt-3 text-[clamp(2.75rem,7vw,4.75rem)] font-extrabold leading-[1.04] tracking-tight">
+            <h1 className="mt-3 text-[clamp(2.2rem,7vw,4.75rem)] font-extrabold leading-[1.04] tracking-tight">
               <span className="hl-2">Little stories,</span>{" "}
               <span className="hl">big ideas.</span>
             </h1>
@@ -316,7 +316,7 @@ async function BlogContent({ searchParams }: Props) {
               action="/blog"
               method="get"
               role="search"
-              className="mx-auto mt-8 flex max-w-lg items-center rounded-full bg-white p-2 pl-6 shadow-[0_14px_34px_rgba(24,61,44,0.12)] lg:mx-0"
+              className="mx-auto mt-8 flex max-w-lg items-center rounded-full bg-white p-2 pl-4 shadow-[0_14px_34px_rgba(24,61,44,0.12)] sm:pl-6 lg:mx-0"
             >
               <label htmlFor="blog-search" className="sr-only">
                 Search articles
@@ -326,11 +326,11 @@ async function BlogContent({ searchParams }: Props) {
                 name="q"
                 defaultValue={q}
                 placeholder="Search articles…"
-                className="min-w-0 flex-1 bg-transparent text-base text-[#3D4540] outline-none placeholder:text-[#626B63]"
+                className="min-w-0 flex-1 bg-transparent text-sm text-[#3D4540] outline-none placeholder:text-[#626B63] sm:text-base"
               />
               <button
                 type="submit"
-                className="rounded-full bg-[#226A3B] px-6 py-3 text-base font-bold text-white transition-colors hover:bg-[#19522d]"
+                className="rounded-full bg-[#226A3B] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#19522d] sm:px-6 sm:py-3 sm:text-base"
               >
                 Search
               </button>

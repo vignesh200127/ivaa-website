@@ -389,25 +389,25 @@ export default function CurriculumPage() {
             </div>
 
             {/* Overlapping circles (desktop) – outer box positions, inner box bounces */}
-            <div className="relative mx-auto mt-10 hidden h-[420px] max-w-[720px] sm:block">
-              <div className="absolute left-[30px] top-[20px] h-[300px] w-[300px]">
+            <div className="relative mx-auto mt-10 hidden h-[360px] max-w-[720px] sm:block md:h-[420px]">
+              <div className="absolute left-[4%] top-[20px] aspect-square w-[42%] max-w-[300px]">
                 <div className="cur-bounce grid h-full w-full place-items-center rounded-full bg-[#ffe58f]/90">
-                  <span className="-ml-14 -mt-16 font-display text-4xl font-bold text-[#226A3B]">
+                  <span className="-ml-10 -mt-12 font-display text-3xl font-bold text-[#226A3B] md:-ml-14 md:-mt-16 md:text-4xl">
                     Safe
                   </span>
                 </div>
               </div>
-              <div className="absolute right-[30px] top-[20px] h-[300px] w-[300px]">
+              <div className="absolute right-[4%] top-[20px] aspect-square w-[42%] max-w-[300px]">
                 <div
                   style={delay(0.45)}
                   className="cur-bounce grid h-full w-full place-items-center rounded-full bg-[#f9cdbd]/90"
                 >
-                  <span className="-mt-16 ml-14 font-display text-4xl font-bold text-[#226A3B]">
+                  <span className="-mt-12 ml-10 font-display text-3xl font-bold text-[#226A3B] md:-mt-16 md:ml-14 md:text-4xl">
                     Curious
                   </span>
                 </div>
               </div>
-              <div className="absolute left-1/2 top-[140px] h-[300px] w-[300px] -translate-x-1/2">
+              <div className="absolute left-1/2 top-[120px] aspect-square w-[42%] max-w-[300px] -translate-x-1/2 md:top-[140px]">
                 <div
                   style={delay(0.9)}
                   className="cur-bounce grid h-full w-full place-items-center rounded-full bg-[#c7e6e3]/90"

@@ -114,7 +114,7 @@ export default function Navbar() {
       </Link>
 
       {/* Desktop links */}
-      <ul className="hidden items-center gap-4 lg:flex xl:gap-6">
+      <ul className="hidden items-center gap-2.5 lg:flex xl:gap-5 2xl:gap-6">
         {links.map((l) => {
           const isDropOpen = openDropdown === l.label;
           return l.children ? (

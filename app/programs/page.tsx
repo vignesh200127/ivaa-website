@@ -312,7 +312,7 @@ export default function ProgramsPage() {
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#ffe58f]">
                 Our programs
               </p>
-              <h1 className="mt-4 text-[clamp(2.75rem,8vw,5.25rem)] font-extrabold leading-[1.02] tracking-tight">
+              <h1 className="mt-4 text-[clamp(2.2rem,8vw,5.25rem)] font-extrabold leading-[1.02] tracking-tight">
                 <span className="hl-2">Little steps.</span>{" "}
                 <span className="hl">Wonderful journeys.</span>
               </h1>

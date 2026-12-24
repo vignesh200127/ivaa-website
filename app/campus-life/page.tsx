@@ -103,7 +103,7 @@ export default function CampusLifePage() {
               / <span className="font-bold text-[#183d2c]">Campus Life</span>
             </nav>
             <Eyebrow className="mt-8">Campus life</Eyebrow>
-            <h1 className="mt-4 text-[clamp(2.75rem,7.5vw,4.9rem)] font-extrabold leading-[1.08] tracking-tight">
+            <h1 className="mt-4 text-[clamp(2.2rem,7.5vw,4.9rem)] font-extrabold leading-[1.08] tracking-tight">
               <span className="hl-2">A little world</span> made for{" "}
               <span className="hl rounded-2xl bg-[#ffe58f] px-3 [box-decoration-break:clone]">
                 big wonder.
@@ -157,7 +157,7 @@ export default function CampusLifePage() {
                 </p>
               </div>
             </div>
-            <p className="absolute -bottom-4 left-2 -rotate-3 rounded-full bg-white px-5 py-3 text-base font-extrabold text-[#183d2c] shadow-lg sm:-left-6 sm:bottom-10 sm:text-lg">
+            <p className="absolute -bottom-4 left-2 -rotate-3 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-[#183d2c] shadow-lg sm:-left-6 sm:bottom-10 sm:px-5 sm:py-3 sm:text-lg">
               Space to play and explore <span aria-hidden="true">✿</span>
             </p>
           </div>

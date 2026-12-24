@@ -198,7 +198,7 @@ export default function ApproachPage() {
               / <span className="font-bold text-[#183d2c]">Our Approach</span>
             </nav>
             <Eyebrow className="mt-8">Our approach</Eyebrow>
-            <h1 className="mt-4 text-[clamp(2.75rem,8vw,5.25rem)] font-extrabold leading-[1.05] tracking-tight">
+            <h1 className="mt-4 text-[clamp(2.2rem,8vw,5.25rem)] font-extrabold leading-[1.05] tracking-tight">
               <span className="hl-2">Curiosity in motion.</span>{" "}
               <span className="hl underline decoration-[#F9BA00] decoration-wavy decoration-[3px] underline-offset-[10px]">
                 Confidence in bloom.
@@ -235,7 +235,7 @@ export default function ApproachPage() {
             {chips.map((c) => (
               <span
                 key={c.label}
-                className={`absolute rounded-full px-3.5 py-2 text-sm font-extrabold text-[#183d2c] shadow-[0_10px_28px_rgba(24,61,44,0.15)] sm:px-5 sm:py-3 sm:text-lg ${c.pos} ${c.bg}`}
+                className={`absolute rounded-full px-3 py-1.5 text-xs font-extrabold text-[#183d2c] shadow-[0_10px_28px_rgba(24,61,44,0.15)] sm:px-5 sm:py-3 sm:text-lg ${c.pos} ${c.bg}`}
               >
                 {c.label}
               </span>

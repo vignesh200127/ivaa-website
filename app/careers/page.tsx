@@ -219,7 +219,7 @@ export default function CareersPage({ searchParams }: Props) {
               <span className="font-bold text-[#226A3B]">Careers</span>
             </nav>
             <Eyebrow className="mt-8">Careers at IVAA</Eyebrow>
-            <h1 className="mt-3 text-[clamp(2.75rem,8vw,5.25rem)] font-extrabold leading-[1.04] tracking-tight">
+            <h1 className="mt-3 text-[clamp(2.2rem,8vw,5.25rem)] font-extrabold leading-[1.04] tracking-tight">
               Come{" "}
               <span className="hl underline decoration-[#F9BA00] decoration-wavy decoration-[3px] underline-offset-[10px]">grow</span>{" "}
               <span className="hl-2">with us.</span>
@@ -261,10 +261,10 @@ export default function CareersPage({ searchParams }: Props) {
             >
               We’re<br />hiring!
             </span>
-            <span className="absolute -right-1 top-[18%] rotate-[4deg] rounded-full bg-white px-4 py-2.5 text-base font-extrabold text-[#226A3B] shadow-lg sm:px-5 sm:py-3 sm:text-lg">
+            <span className="absolute -right-1 top-[18%] rotate-[4deg] rounded-full bg-white px-3.5 py-2 text-xs font-extrabold text-[#226A3B] shadow-lg sm:px-5 sm:py-3 sm:text-lg">
               Teach with heart <span aria-hidden="true">♥</span>
             </span>
-            <span className="absolute bottom-0 left-[6%] -rotate-3 rounded-full bg-white px-4 py-2.5 text-base font-extrabold text-[#226A3B] shadow-lg sm:px-5 sm:py-3 sm:text-lg">
+            <span className="absolute bottom-0 left-[6%] -rotate-3 rounded-full bg-white px-3.5 py-2 text-xs font-extrabold text-[#226A3B] shadow-lg sm:px-5 sm:py-3 sm:text-lg">
               Hongasandra, Bengaluru
             </span>
           </div>

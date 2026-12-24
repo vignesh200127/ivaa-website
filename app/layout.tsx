@@ -24,6 +24,11 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "IVAA Early Years",
   description: "Where Little Wings Take Flight.",
+  icons: {
+    icon: "/images/logo/logo.png",
+    shortcut: "/images/logo/logo.png",
+    apple: "/images/logo/logo.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
